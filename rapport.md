@@ -1,6 +1,6 @@
 ## Rapport du 10/12/2026 20:35
 
-Total : **2533**
+**2534**
 
 | Type | Nombre |
 | :--- | :--- |
@@ -15,4 +15,4 @@ Total : **2533**
 | .html | 47 |
 | (sans extension) | 47 |
 
-Les fichiers images (notamment .png et .jpg) constituent la catégorie la plus représentée dans les téléchargements. Les documents PDF arrivent en troisième position, complétant ainsi la domination des formats visuels et documentaires.
+Le volume de téléchargements est largement dominé par les formats d'images, notamment les fichiers .png et .jpg. Les documents au format .pdf représentent également une part significative de l'activité totale.
