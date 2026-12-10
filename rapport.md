@@ -1,6 +1,6 @@
-## Rapport du 10/12/2026 20:51
+## Rapport du 10/12/2026 20:52
 
-Total : **2542 fichiers**
+Total : **2543**
 
 | Type | Nombre |
 | :--- | :--- |
@@ -15,4 +15,4 @@ Total : **2542 fichiers**
 | .html | 47 |
 | (sans extension) | 47 |
 
-Le volume de téléchargements est largement dominé par les formats d'images, notamment les fichiers .png et .jpg. Les documents PDF occupent également une place importante dans la répartition des fichiers.
+Les fichiers d'images dominent largement l'activité de téléchargement, particulièrement les formats .png et .jpg. Les documents au format PDF constituent également une part importante de la répartition.
