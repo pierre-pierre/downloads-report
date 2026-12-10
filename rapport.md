@@ -1,6 +1,6 @@
-## Rapport du 10/12/2026 20:34
+## Rapport du 10/12/2026 20:35
 
-Total : **2531**
+**2532**
 
 | Type | Nombre |
 | :--- | :--- |
@@ -8,11 +8,11 @@ Total : **2531**
 | .jpg | 488 |
 | .pdf | 335 |
 | .mo | 114 |
-| .jpeg | 112 |
+| .jpeg | 113 |
 | .heic | 76 |
 | .zip | 52 |
 | .docx | 50 |
 | .html | 47 |
 | (sans extension) | 47 |
 
-Le volume de téléchargements est largement dominé par les formats d'images, notamment les fichiers .png et .jpg. Les documents PDF représentent également une part significative de l'activité totale.
+Les téléchargements sont largement dominés par les formats d'images, particulièrement les fichiers .png et .jpg. Les documents au format PDF représentent également une part importante de l'activité totale.
