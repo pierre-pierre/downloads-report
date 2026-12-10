@@ -1,11 +1,11 @@
-## Rapport du 10/12/2026 20:54
+## Rapport du 10/12/2026 20:55
 
-Total : **2549**
+Total : **2550** fichiers
 
 | Type | Nombre |
 | :--- | :--- |
 | .png | 766 |
-| .jpg | 492 |
+| .jpg | 493 |
 | .pdf | 335 |
 | .jpeg | 117 |
 | .mo | 114 |
@@ -15,4 +15,4 @@ Total : **2549**
 | .html | 47 |
 | (sans extension) | 47 |
 
-Les formats d'images (.png et .jpg) constituent la grande majorité des téléchargements. Les fichiers PDF représentent également une part importante du volume total de données.
+Les fichiers d'images constituent la catégorie largement dominante des téléchargements. Les documents au format PDF représentent également une part importante de l'activité globale.
