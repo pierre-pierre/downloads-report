@@ -1,6 +1,6 @@
 ## Rapport du 12/12/2026 18:45
 
-Total : **2564**
+**2565**
 
 | Type | Nombre |
 | :--- | :--- |
@@ -15,4 +15,4 @@ Total : **2564**
 | .html | 47 |
 | (sans extension) | 47 |
 
-Le téléchargement est largement dominé par les formats d'images, particulièrement les fichiers .png et .jpg. Les documents au format .pdf constituent également une part importante du volume total de données.
+Les téléchargements sont majoritairement composés de fichiers images, notamment au format .png et .jpg. Les documents PDF et les fichiers .mo représentent également une part significative de l'activité globale.
