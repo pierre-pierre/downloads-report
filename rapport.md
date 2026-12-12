@@ -1,6 +1,6 @@
-## Rapport du 11/12/2026 23:30
+## Rapport du 12/12/2026 18:44
 
-Total : **2560** fichiers
+**2561**
 
 | Type | Nombre |
 | :--- | :--- |
@@ -15,4 +15,4 @@ Total : **2560** fichiers
 | .html | 47 |
 | (sans extension) | 47 |
 
-Le volume de téléchargement est majoritairement composé de formats d'images, particulièrement les extensions .png et .jpg. Les fichiers de type PDF constituent également une part importante des données traitées.
+Le volume de téléchargements est largement dominé par les formats d'images et les documents PDF. Ces quelques types de fichiers constituent la grande majorité de l'activité enregistrée.
